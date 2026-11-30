@@ -128,7 +128,7 @@ Set `browser.tabs.closeWindowWithLastTab` to `false`
 
 If you like this theme and want to support its development, you can donate via PayPal:
 
-**🔗 [Donate to kyrisk@gmail.com](https://www.paypal.com/donate/?business=kyrisk@gmail.com)**
+**☕ [Ko-fi](https://ko-fi.com/wolfyrion)** · **🔗 [Donate to kyrisk@gmail.com](https://www.paypal.com/donate/?business=kyrisk@gmail.com)**
 
 Thank you for supporting open customization! 🙌
 
